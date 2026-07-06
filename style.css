@@ -1,0 +1,53 @@
+ body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(11, 0, 0);
+    min-width: 100vh;
+    min-height: 100vh;
+ }
+ .card{
+    background-color: hsl(244, 37%, 16%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0px;
+}
+
+.img{
+    filter: grayscale(100%) sepia(30%) hue-rotate(230deg)
+    saturate(500%)
+}
+
+
+.img img{
+    width: 450px;
+    height: 400px;
+;
+
+ }
+ .text{
+  width: 450px;
+  text-align: start;
+  margin: 30px;
+  color: hsl(0, 0%, 100%);
+  font-weight: 700;
+}
+.light{
+    color:  hsl(277, 64%, 61%)
+;
+}
+
+
+@media (max-width :780px)
+{
+.card{
+    display: flex;
+    flex-direction: column;
+}
+
+.img img{
+    width: 300px;
+
+}
+}
